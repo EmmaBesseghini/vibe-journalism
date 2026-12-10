@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Vibe Journalism Archive</title>
+  <meta name="description" content="A searchable inventory of vibe journalism cases: journalists building news tools by describing intent to generative AI.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' fill='%23121212'/><text x='16' y='23' font-family='Georgia,serif' font-size='19' font-weight='700' fill='white' text-anchor='middle'>V</text></svg>">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap">
+      <div class="topline">
+        <span id="today"></span>
+        <span class="topline-right">An inventory of AI-built newsroom tools</span>
+      </div>
+      <a class="masthead" href="#/">The Vibe Journalism Archive</a>
+      <nav class="sections" aria-label="Sections">
+        <a href="#/" data-nav="archive">All cases</a>
+        <a href="#/?rel=High" data-nav="rel-High">High relevance</a>
+        <a href="#/?rel=Medium" data-nav="rel-Medium">Medium</a>
+        <a href="#/?rel=Low" data-nav="rel-Low">Low</a>
+        <a href="#/about" data-nav="about">About &amp; criteria</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="wrap" tabindex="-1">
+    <p class="loading">Loading cases…</p>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <span class="footer-mark">The Vibe Journalism Archive</span>
+      <p id="footer-meta"></p>
+    </div>
+  </footer>
+
+  <script src="assets/app.js"></script>
+</body>
+</html>
